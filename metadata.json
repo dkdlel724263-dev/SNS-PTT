@@ -1,0 +1,5 @@
+{
+  "name": "Privacy Type Test (PTT)",
+  "description": "An MBTI-style SNS privacy awareness test for students to discover their digital safety personality.",
+  "requestFramePermissions": []
+}
